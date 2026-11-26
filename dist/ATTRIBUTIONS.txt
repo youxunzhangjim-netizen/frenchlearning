@@ -1,0 +1,35 @@
+ATELIER DE FRANÇAIS — SOURCE AND AUDIO ATTRIBUTION
+Checked: 2026-11-21
+
+Course sentences, questions, diagrams and layout are original teaching material. TEF and TCF names identify preparation targets; no affiliation with or endorsement by the test owners is implied. Official sample questions and institutional logos are not republished here.
+
+SYNTHETIC AUDIO
+Piper engine: https://github.com/OHF-Voice/piper1-gpl
+French model: https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/siwis/medium
+French model card: https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/siwis/medium/MODEL_CARD
+SIWIS French Speech Synthesis Database: https://datashare.is.ed.ac.uk/handle/10283/2353
+Dataset creators: Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner, Alexandros Lazaridis.
+Dataset licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Changes/use: Neural speech models were used to synthesize new French learning texts; the original database recordings are not included. The audio is synthetic, not an authentic examination recording.
+Spanish model: https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx/medium
+Spanish model card: https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_ES/davefx/medium/MODEL_CARD
+Spanish dataset: DaveFX, CC0, https://github.com/OHF-Voice/voice-datasets
+The engine and model binaries are not distributed in this website or download package.
+
+OFFICIAL EXAM SOURCES
+https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/passation/
+https://www.lefrancaisdesaffaires.fr/candidat/test-evaluation-francais/tef-canada/resultats/
+https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuves-ce.pdf
+https://www.lefrancaisdesaffaires.fr/wp-content/uploads/2024/10/tef-exemples-epreuves-co.pdf
+https://www.france-education-international.fr/test/tcf-canada
+https://www.france-education-international.fr/document/manuel-candidat-tcf-en
+https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html
+
+DESIGN AND LEARNING REFERENCES (inspiration, not copied assets)
+https://www.institutfrancais.com/fr
+https://www.bnf.fr/fr
+https://apprendre.tv5monde.com/fr
+https://francaisfacile.rfi.fr/fr/
+https://www.awwwards.com/websites/education/
+https://land-book.com/
+https://godly.design/

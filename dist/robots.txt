@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frenchlearning-atelier.pages.dev/sitemap.xml

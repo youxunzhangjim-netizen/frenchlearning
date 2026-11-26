@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17304a">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Atelier de français · 法語學習室">
+  <meta property="og:description" content="Words in context, audio and French practice. 繁中／English · A0–C2 分級課程與單元練習。">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://frenchlearning-atelier.pages.dev/">
+  <meta name="description" content="從第一句法文到獨立表達。A0–C2 分級課程、單元練習、單字例句與 TEF／TCF 四技能模擬練習。">
+  <title>Atelier de français · 法語學習室</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="theme.js?v=10.0.0"></script>
+  <link rel="stylesheet" href="styles.css?v=10.0.0">
+</head>
+<body>
+  <a class="skip-link" href="#app" data-action="skip" data-i18n="skipContent">跳到主要內容</a>
+  <div class="site-shell">
+    <aside class="sidebar" aria-label="主要導覽">
+      <a class="brand" href="#home" aria-label="法語學習室首頁">
+        <span class="brand-mark" aria-hidden="true">a<span>.</span></span>
+        <span class="brand-text"><span lang="fr">Atelier<br> de français</span><small data-i18n="brandSubtitle">法語學習室</small></span>
+      </a>
+      <div class="sidebar-rule" aria-hidden="true"></div>
+      <p class="nav-caption" data-i18n="navCaption">你的法文練習空間</p>
+      <nav id="nav" class="nav">
+        <button class="active" data-action="nav" data-page="home"><span class="nav-symbol" aria-hidden="true">⌂</span><span data-i18n="navHome">學習首頁</span></button>
+        <button data-action="nav" data-page="learn"><span class="nav-symbol" aria-hidden="true">▤</span><span data-i18n="navLearn">分級課程</span></button>
+        <button data-action="nav" data-page="dictionary"><span class="nav-symbol type-symbol" aria-hidden="true">Aa</span><span data-i18n="navDictionary">單字與例句</span></button>
+        <button data-action="nav" data-page="grammar"><span class="nav-symbol" aria-hidden="true">≡</span><span data-i18n="navGrammar">文法與句構</span></button>
+        <button data-action="nav" data-page="forms"><span class="nav-symbol" aria-hidden="true">↻</span><span data-i18n="navForms">詞形變化</span></button>
+        <button data-action="nav" data-page="expressions"><span class="nav-symbol" aria-hidden="true">◇</span><span data-i18n="navExpressions">片語與特殊用法</span></button>
+        <button data-action="nav" data-page="exams"><span class="nav-symbol" aria-hidden="true">◷</span><span data-i18n="navExams">完整模擬考試</span></button>
+        <button data-action="nav" data-page="advanced"><span class="nav-symbol" aria-hidden="true">✦</span><span data-i18n="navAdvanced">進階能力拓展</span></button>
+        <span class="nav-separator" aria-hidden="true"></span>
+        <button data-action="nav" data-page="notes"><span class="nav-symbol" aria-hidden="true">☆</span><span data-i18n="navNotes">收藏與筆記</span></button>
+        <button data-action="nav" data-page="progress"><span class="nav-symbol" aria-hidden="true">▥</span><span data-i18n="navProgress">學習紀錄</span></button>
+        <button data-action="nav" data-page="guide"><span class="nav-symbol" aria-hidden="true">ⓘ</span><span data-i18n="navGuide">考試與使用指南</span></button>
+        <button data-action="nav" data-page="settings"><span class="nav-symbol" aria-hidden="true">⚙</span><span data-i18n="navSettings">聲音與設定</span></button>
+      </nav>
+      <div class="sidebar-foot"><span class="small-flourish" aria-hidden="true">a.</span><p lang="fr">Un mot.<br>Une phrase.<br>Une nouvelle voix.</p><small data-i18n="sidebarNote">每天一點，學會用自己的話表達。</small></div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-title"><span class="eyebrow" lang="fr">LANGUE & CULTURE</span><span id="page-label" aria-live="polite" data-i18n="workspaceTitle">從理解到表達</span></div>
+        <div class="topbar-actions">
+          <label class="language-control" for="lang-toggle"><span class="sr-only" data-i18n="interfaceLanguage">介面語言</span><span class="language-icon" aria-hidden="true">文 / A</span><select id="lang-toggle"><option value="zh" selected>繁體中文</option><option value="en">English</option></select></label>
+          <button type="button" id="theme-toggle" class="theme-toggle" data-action="theme-switch" role="switch" aria-checked="false" aria-label="暗色介面" title="切換淺色／暗色"><span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span><span class="theme-sun">☀</span><span class="theme-moon">☾</span></span></button>
+          <label class="switch"><input id="spanish-toggle" type="checkbox"><span data-i18n="spanishComparison">西文</span></label>
+          <button class="small secondary backup-button" data-action="backup-export"><span data-i18n="exportProgress">匯出進度</span></button>
+        </div>
+      </header>
+
+      <main id="app" class="stage" tabindex="-1">
+        <section class="loading-state" aria-live="polite">
+          <div class="loading-glyph" aria-hidden="true">a.</div>
+          <div class="eyebrow" lang="fr">ATELIER DE FRANÇAIS</div>
+          <h1 data-i18n="loadingTitle">正在準備你的法文練習空間</h1>
+          <p class="muted" data-i18n="loadingText">課程依需求載入，聲音在你按下播放時開始。</p>
+          <noscript>這份互動教材需要 JavaScript。This interactive learning website requires JavaScript.</noscript>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span lang="fr" class="footer-brand">Atelier de français</span><p data-i18n="footerNote">獨立編寫的學習教材 · 練習分數不代表官方考試成績</p><button class="text-button" data-action="nav" data-page="guide" data-i18n="sourcesAndScope">來源與教材範圍</button></footer>
+    </div>
+  </div>
+
+  <div id="now-playing" class="now-playing" hidden role="status"><span class="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="playing-label" data-i18n="audioPlaying">音訊播放中</span><button data-action="stop-audio" class="small" data-i18n="stopAudio">停止</button></div>
+  <aside id="timer" class="timer collapsed" aria-label="練習計時器">
+    <button class="timer-handle" data-action="timer-collapse" aria-expanded="false" aria-controls="timer-body"><span aria-hidden="true">◷</span><span data-i18n="practiceTimer">練習計時器</span><span class="timer-toggle-mark" aria-hidden="true">＋</span></button>
+    <div id="timer-body" class="timer-body">
+      <div id="timer-display" class="timer-display" aria-live="off">25:00</div>
+      <div class="timer-inputs"><label><input id="timer-min" type="number" min="0" max="360" value="25" inputmode="numeric"><span data-i18n="minutes">分</span></label><label><input id="timer-sec" type="number" min="0" max="59" value="0" inputmode="numeric"><span data-i18n="seconds">秒</span></label></div>
+      <label class="field timer-category-label"><span data-i18n="practiceType">練習類型</span><select id="timer-category"><option value="vocabulary" data-i18n="vocabulary">單字</option><option value="listening" data-i18n="listening">聽力</option><option value="reading" data-i18n="reading">閱讀</option><option value="grammar" data-i18n="grammar">文法</option><option value="writing" data-i18n="writing">寫作</option><option value="speaking" data-i18n="speaking">口說</option><option value="exam" data-i18n="mockExam">模擬考試</option></select></label>
+      <div class="timer-buttons"><button class="primary" data-action="timer-start" data-i18n="startTimer">開始</button><button class="secondary" data-action="timer-reset" data-i18n="resetTimer">重設</button></div>
+      <p class="timer-help muted" data-i18n="timerHelp">考試使用獨立計時，不受此計時器影響。</p>
+    </div>
+  </aside>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="learning-order.js?v=10.0.0"></script>
+  <script type="module" src="app.js?v=10.0.0"></script>
+</body>
+</html>
