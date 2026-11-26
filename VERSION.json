@@ -1,22 +1,11 @@
 {
-  "package": "FrenchLearning Atelier",
-  "content_version": "10.0.0",
-  "export_date": "2026-11-26",
-  "source_commit": "340ca0dab571c0e1425c1cae8c15347a0d1bb19d",
-  "levels": [
-    "A0",
-    "A1",
-    "A2",
-    "B1",
-    "B2",
-    "C1",
-    "C2"
-  ],
-  "units": 84,
-  "indexed_entries": 2780,
-  "audio_files": 13614,
+  "version": "11.0.0",
+  "date": "2026-11-26",
+  "title": "Atelier de français",
+  "entries": 3020,
+  "units": 98,
+  "source_commit": "62bed48ec492a1d778c01290b6151cbab62f8409",
   "static_directory": "dist",
-  "repository": "https://github.com/youxunzhangjim-netizen/frenchlearning",
-  "proposed_project_name": "frenchlearning-atelier",
-  "deployment_status": "not_deployed_to_cloudflare"
+  "proposed_pages_url": "https://frenchlearning-atelier.pages.dev",
+  "url_status": "Proposed deployment address; not created by this package."
 }

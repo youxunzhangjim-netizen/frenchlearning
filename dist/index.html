@@ -14,8 +14,8 @@
   <meta name="description" content="從第一句法文到獨立表達。A0–C2 分級課程、單元練習、單字例句與 TEF／TCF 四技能模擬練習。">
   <title>Atelier de français · 法語學習室</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <script src="theme.js?v=10.0.0"></script>
-  <link rel="stylesheet" href="styles.css?v=10.0.0">
+  <script src="theme.js?v=11.0.0"></script>
+  <link rel="stylesheet" href="styles.css?v=11.0.0">
 </head>
 <body>
   <a class="skip-link" href="#app" data-action="skip" data-i18n="skipContent">跳到主要內容</a>
@@ -30,6 +30,7 @@
       <nav id="nav" class="nav">
         <button class="active" data-action="nav" data-page="home"><span class="nav-symbol" aria-hidden="true">⌂</span><span data-i18n="navHome">學習首頁</span></button>
         <button data-action="nav" data-page="learn"><span class="nav-symbol" aria-hidden="true">▤</span><span data-i18n="navLearn">分級課程</span></button>
+        <button data-action="nav" data-page="topics"><span class="nav-symbol type-symbol" aria-hidden="true">01</span><span data-i18n="navTopics">數字・日期・地點</span></button>
         <button data-action="nav" data-page="dictionary"><span class="nav-symbol type-symbol" aria-hidden="true">Aa</span><span data-i18n="navDictionary">單字與例句</span></button>
         <button data-action="nav" data-page="grammar"><span class="nav-symbol" aria-hidden="true">≡</span><span data-i18n="navGrammar">文法與句構</span></button>
         <button data-action="nav" data-page="forms"><span class="nav-symbol" aria-hidden="true">↻</span><span data-i18n="navForms">詞形變化</span></button>
@@ -66,7 +67,7 @@
         </section>
       </main>
 
-      <footer class="site-footer"><span lang="fr" class="footer-brand">Atelier de français</span><p data-i18n="footerNote">獨立編寫的學習教材 · 練習分數不代表官方考試成績</p><button class="text-button" data-action="nav" data-page="guide" data-i18n="sourcesAndScope">來源與教材範圍</button></footer>
+      <footer class="site-footer"><span id="release-label" class="release-label">v11.0.0</span><span lang="fr" class="footer-brand">Atelier de français</span><p data-i18n="footerNote">獨立編寫的學習教材 · 練習分數不代表官方考試成績</p><button class="text-button" data-action="nav" data-page="guide" data-i18n="sourcesAndScope">來源與教材範圍</button></footer>
     </div>
   </div>
 
@@ -82,7 +83,7 @@
     </div>
   </aside>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-  <script src="learning-order.js?v=10.0.0"></script>
-  <script type="module" src="app.js?v=10.0.0"></script>
+  <script src="learning-order.js?v=11.0.0"></script>
+  <script type="module" src="app.js?v=11.0.0"></script>
 </body>
 </html>

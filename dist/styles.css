@@ -539,3 +539,18 @@ html{scroll-padding-top:88px}
 @media(max-width:700px){.unit-objectives>summary{min-height:40px}.resume-notice button{min-height:40px}}
 
 @media(max-width:900px){.brand-text small{display:none}}
+
+/* v11: complete topic lists, compact enough for repeated practice. */
+.topic-shortcuts{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.topic-shortcuts>span{font-size:.85rem;color:var(--muted);margin-inline-end:4px}
+.topic-shortcuts button,.topic-jumps button{font-size:.85rem;padding:6px 10px;min-height:36px}
+.topic-shortcuts button[aria-current="page"]{font-weight:650}
+.topic-jumps{margin:8px 0;gap:6px}
+.topic-section>.section-head{flex-wrap:wrap;margin-top:20px}
+.topic-section>.section-head>.row{margin-inline-start:auto}
+.topic-section .section-head button{font-size:.8rem;padding:5px 8px;min-height:34px}
+.topic-note{font-size:.9rem;line-height:1.5;margin:4px 0 8px;color:var(--muted)}
+.number-label{display:inline-block;min-width:1.8em;margin-inline-end:5px;color:var(--muted);font-size:.85em;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.topic-shortcuts button,.topic-jumps button,.topic-section .section-head button{min-height:44px}.topic-section>.section-head>.row{margin-inline-start:0;width:100%}}
+
+.release-label{font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
